@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OG Studio</title>
+<link rel="stylesheet" href="access.css">
+</head>
+<body>
+<main>
+  <h1><img src="../icons/48.png" alt="" width="24" height="24"> OG Studio</h1>
+  <section id="off" hidden>
+    <p><b>OG Studio is switched off on YouTube Studio.</b></p>
+    <p>Chrome's site access for this extension is set to <i>When you click the extension</i>, so the classic layout can't load.</p>
+    <button id="allow" type="button">Turn on for YouTube Studio</button>
+    <p class="small">Chrome will ask you to allow studio.youtube.com. OG Studio only runs there, and no data leaves your browser.</p>
+  </section>
+  <section id="on" hidden>
+    <p><b>OG Studio is on for YouTube Studio.</b></p>
+    <p>Open or reload YouTube Studio to see the classic Channel analytics page.</p>
+    <button id="open" type="button">Open YouTube Studio</button>
+  </section>
+  <p id="err" class="small err" hidden></p>
+</main>
+<script src="access.js"></script>
+</body>
+</html>

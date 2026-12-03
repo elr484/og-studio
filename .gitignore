@@ -6,3 +6,4 @@ store/
 *.zip
 .DS_Store
 launch/
+.secrets/

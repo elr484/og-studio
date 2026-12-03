@@ -36,11 +36,16 @@ Get it from the [Chrome Web Store](https://chromewebstore.google.com/detail/og-s
 
 Or install it by hand: download `OG-Studio-1.1.0.zip` from [Releases](https://github.com/rishavc300/og-studio/releases), unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and pick the folder.
 
+## Not working?
+
+If Studio still shows the new layout, Chrome's site access for OG Studio is probably set to **When you click the extension**, which stops it from running. Click the OG Studio icon in the toolbar (it shows a red **!** when this happens) and press **Turn on for YouTube Studio**. Or right-click the icon → *This can read and change site data* → **On studio.youtube.com**, then reload Studio.
+
 ## Project layout
 
 | Path | What it does |
 | --- | --- |
 | `extension/src/early.js` | Runs first and turns the flags off |
+| `extension/src/bg.js`, `extension/page/` | Toolbar popup and check that Chrome lets OG Studio run on Studio |
 | `extension/src/main.js` | Revenue rule, watchdog, and starting the backup page |
 | `extension/src/data.js` | Reads Studio's data for the backup page |
 | `extension/src/ui.js`, `tabs.js`, `og.css` | The backup page |
